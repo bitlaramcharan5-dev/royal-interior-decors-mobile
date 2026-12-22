@@ -1,0 +1,56 @@
+{
+  "brandName": "Royal Interior Decors",
+  "shortName": "Royal Interior",
+  "monogram": "RI",
+  "tagline": "Architectural Interiors & Bespoke Living",
+  "industry": "Interior Design",
+  "phoneE164": "+919704899390",
+  "phoneDisplay": "+91 97048 99390",
+  "whatsappNumber": "919704899390",
+  "whatsappBaseUrl": "https://wa.me/919704899390",
+  "defaultWhatsappMessage": "Hello, I am interested in your interior design services. Could you please share more details and arrange a consultation?",
+  "googleBusinessProfileUrl": "https://share.google/Id8CSDyRQyRxskYB0",
+  "googleMapsDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Interior+Decors",
+  "googleKgmid": "/g/11y5fvn2fy",
+  "siteUrl": "",
+  "address": null,
+  "city": null,
+  "state": null,
+  "postalCode": null,
+  "businessHours": null,
+  "email": null,
+  "googleRating": null,
+  "reviewCount": null,
+  "yearsExperience": null,
+  "completedProjectsCount": null,
+  "socialLinks": {
+    "instagram": null,
+    "facebook": null,
+    "youtube": null,
+    "pinterest": null
+  },
+  "introduction": "A bespoke interior design studio dedicated to thoughtful spatial planning, warm architectural materiality, and refined residential execution. Every project begins with a private consultation tailored to your home, lifestyle, and aesthetic vision.",
+  "designPhilosophy": "Quiet luxury is built through proportion, natural material honesty, and layered architectural lighting. Rather than chasing fleeting trends, we focus on calm, enduring spaces where joinery, stone, wood, and light work together seamlessly.",
+  "philosophyPillars": [
+    {
+      "title": "Architectural Proportion",
+      "description": "Every wall elevation, ceiling plane, and furniture footprint is composed around sightlines and natural movement."
+    },
+    {
+      "title": "Honest Materiality",
+      "description": "Curated fluted walnut, limewash ivory finishes, honed travertine, and brushed champagne accents built to age gracefully."
+    },
+    {
+      "title": "Layered Lighting",
+      "description": "Warm ambient coves, grazing linear accents, and sculptural focal fixtures transform a room from daylight to evening sanctuary."
+    }
+  ],
+  "verification": {
+    "businessNameSource": "Extracted from the supplied Google profile redirect link (q=Royal+Interior+Decors, kgmid=/g/11y5fvn2fy). Confirm exact registered spelling before launch.",
+    "phoneSource": "Provided directly by client.",
+    "profileAccessStatus": "Direct automated access to the Google Business Profile encountered Google's anti-bot reCAPTCHA check (HTTP 429). Address, business hours, ratings, reviews, confirmed services, and real business photographs have intentionally been left blank rather than invented.",
+    "lastUpdated": "2026-12-20",
+    "showTransparencyNotes": true
+  },
+  "studioPhotos": []
+}

@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0B0D0F;
+  --color-obsidian-soft: #14171B;
+  --color-obsidian-card: #1A1D22;
+  --color-ivory: #F5F1E8;
+  --color-champagne: #C9A96E;
+  --color-champagne-light: #DFC798;
+  --color-walnut: #765039;
+  --color-beige: #D8CBB8;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-obsidian: #0B0D0F;
+  --surface-elevated: #14171B;
+  --ink-ivory: #F5F1E8;
+  --ink-beige: #D8CBB8;
+  --accent-gold: #C9A96E;
+  --accent-walnut: #765039;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --shell-max-width: 430px;
+}
+
+@layer base {
+  html {
+    background-color: #060708;
+    color: var(--ink-ivory);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #060708;
+    color: var(--ink-ivory);
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: rgba(201, 169, 110, 0.18);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 169, 110, 0.35);
+  border-radius: 9999px;
+}
+
+/* Hide horizontal scrollbar on swipe rails */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle architectural ambient backdrop on larger screens */
+.desktop-backdrop {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(118, 80, 57, 0.14), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(201, 169, 110, 0.09), transparent 45%),
+    #060708;
+}
+
+/* Hairline gold shimmer rule */
+.gold-hairline {
+  background: linear-gradient(90deg, transparent, rgba(201, 169, 110, 0.55), transparent);
+  height: 1px;
+}
+
+/* Cinematic slow reveal animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(4px);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-scroll-cue {
+  animation: pulseGlow 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-scroll-cue {
+    animation: none !important;
+  }
+}
+
+/* Fullscreen modal container respects centered mobile width */
+.shell-fixed-bar {
+  width: 100%;
+  max-width: var(--shell-max-width);
+  left: 50%;
+  transform: translateX(-50%);
+}

@@ -1,0 +1,125 @@
+{
+  "confirmationNote": "Service scope below represents suggested interior design categories awaiting direct business confirmation via the Google Business Profile. Confirm exact inclusions and pricing directly on WhatsApp.",
+  "items": [
+    {
+      "id": "full-home-interior-design",
+      "title": "Full-Home Interior Design",
+      "subtitle": "Concept to cohesive residence",
+      "description": "Unified spatial storytelling across every room — harmonizing flooring, wood veneers, colour palettes, lighting plans, and custom joinery.",
+      "deliverables": ["Room-by-room layout planning", "Material & finish boards", "Integrated lighting strategy"],
+      "image": "/media/portfolio/cat-complete-home-900.webp",
+      "imageThumb": "/media/portfolio/cat-complete-home-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in full-home interior design. Please confirm availability, design options, and estimated pricing."
+    },
+    {
+      "id": "residential-interiors",
+      "title": "Residential Interiors",
+      "subtitle": "Apartments, villas & residences",
+      "description": "Tailored interior solutions crafted around daily living rhythms, natural daylight, acoustic comfort, and storage efficiency.",
+      "deliverables": ["Living & dining compositions", "Private bedroom suites", "Foyer & balcony styling"],
+      "image": "/media/portfolio/stage-06-900.webp",
+      "imageThumb": "/media/portfolio/stage-06-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in residential interior design services. Could you please share details and arrange a consultation?"
+    },
+    {
+      "id": "modular-kitchens",
+      "title": "Modular Kitchens",
+      "subtitle": "Precision ergonomic kitchens",
+      "description": "High-function modular cabinetry balancing wet/dry zoning, durable finishes, stone countertops, concealed lighting, and refined hardware.",
+      "deliverables": ["L, U, parallel & island layouts", "Tall unit & pantry planning", "Stone backsplash & task lights"],
+      "image": "/media/portfolio/tour-04-kitchen-900.webp",
+      "imageThumb": "/media/portfolio/tour-04-kitchen-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in modular kitchen interiors. Please share your design options and estimated pricing."
+    },
+    {
+      "id": "custom-furniture",
+      "title": "Custom Furniture",
+      "subtitle": "Made-to-measure pieces",
+      "description": "Bespoke sofas, dining tables, TV consoles, headboards, and sideboards scaled precisely to your room's exact dimensions and palette.",
+      "deliverables": ["TV & media feature walls", "Upholstered beds & benches", "Sculptural dining & side units"],
+      "image": "/media/portfolio/cat-tv-unit-900.webp",
+      "imageThumb": "/media/portfolio/cat-tv-unit-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in custom furniture design. Please share your options and estimated pricing."
+    },
+    {
+      "id": "wardrobes-storage",
+      "title": "Wardrobes & Storage",
+      "subtitle": "Concealed architectural storage",
+      "description": "Full-height hinged, sliding, and walk-in wardrobes in smoked glass, fluted timber, or matte laminate finishes with tailored internal layouts.",
+      "deliverables": ["Walk-in dressing galleries", "Accessory & vanity drawers", "Internal sensor lighting"],
+      "image": "/media/portfolio/tour-08-wardrobe-900.webp",
+      "imageThumb": "/media/portfolio/tour-08-wardrobe-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in custom wardrobes and storage solutions. Please share your options and estimated pricing."
+    },
+    {
+      "id": "false-ceiling-lighting",
+      "title": "False Ceiling & Lighting",
+      "subtitle": "Atmospheric illumination planes",
+      "description": "Sculpted gypsum ceilings, recessed curtain pelmets, perimeter cove lighting, and architectural downlight layouts that elevate every surface.",
+      "deliverables": ["Multi-tier ceiling drawings", "Warm 2700K–3000K cove plans", "Magnetic track & pendant zoning"],
+      "image": "/media/portfolio/cat-false-ceiling-900.webp",
+      "imageThumb": "/media/portfolio/cat-false-ceiling-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in false ceiling and architectural lighting design. Please share options and estimated pricing."
+    },
+    {
+      "id": "space-planning",
+      "title": "Space Planning",
+      "subtitle": "Effortless flow & proportion",
+      "description": "Thoughtful furniture footprints, circulation paths, daylight optimization, and zoning strategies to make compact or expansive homes feel balanced.",
+      "deliverables": ["2D spatial layout options", "Ergonomic clearance checks", "Electrical & HVAC coordination"],
+      "image": "/media/portfolio/tour-03-dining-900.webp",
+      "imageThumb": "/media/portfolio/tour-03-dining-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in space planning services for my property. Could we schedule a consultation?"
+    },
+    {
+      "id": "3d-visualization",
+      "title": "3D Interior Visualization",
+      "subtitle": "Preview before execution",
+      "description": "Photorealistic room perspectives illustrating exact finishes, textures, lighting mood, and cabinetry elevations before site work begins.",
+      "deliverables": ["High-resolution room renders", "Material & colour iterations", "Elevation clarity for teams"],
+      "image": "/media/portfolio/cat-home-office-900.webp",
+      "imageThumb": "/media/portfolio/cat-home-office-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in 3D interior visualization services. Please share package details and timelines."
+    },
+    {
+      "id": "renovation",
+      "title": "Renovation",
+      "subtitle": "Reimagining existing homes",
+      "description": "Thoughtful architectural upgrades refreshing ageing layouts, wall finishes, flooring, kitchens, bathrooms, and lighting without unnecessary clutter.",
+      "deliverables": ["Surface & finish upgrades", "Kitchen & bath remodeling", "Updated lighting & joinery"],
+      "image": "/media/portfolio/stage-02-900.webp",
+      "imageThumb": "/media/portfolio/stage-02-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in home renovation interiors. Could we discuss my space and arrange a consultation?"
+    },
+    {
+      "id": "turnkey-execution",
+      "title": "Turnkey Interior Execution",
+      "subtitle": "Single-point site coordination",
+      "description": "Coordinated on-site management guiding carpentry, false ceiling, painting, electrical, lighting, and final styling through to handover.",
+      "deliverables": ["Site supervision & scheduling", "Vendor & finish coordination", "Snag review before handover"],
+      "image": "/media/portfolio/tour-01-entrance-900.webp",
+      "imageThumb": "/media/portfolio/tour-01-entrance-480.webp",
+      "isConfirmed": false,
+      "mediaOrigin": "ai_concept",
+      "whatsappMessage": "Hello, I am interested in turnkey interior execution. Please share your process and availability."
+    }
+  ]
+}

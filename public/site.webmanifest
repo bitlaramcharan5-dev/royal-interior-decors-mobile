@@ -1,0 +1,16 @@
+{
+  "name": "Royal Interior Decors",
+  "short_name": "Royal Interior",
+  "description": "Luxury smartphone-first interior design portfolio and direct WhatsApp consultation showcase.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D0F",
+  "theme_color": "#0B0D0F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "notice": "Actual completed project photographs are pending upload from the verified studio archive. Conceptual visuals below are clearly labelled as AI-generated renders or curated architectural inspiration photos illustrating our design direction.",
+  "beforeAfter": {
+    "title": "Empty Shell to Luxury Living",
+    "subtitle": "Architectural warmth, fluted walnut elevations, layered cove illumination, and floating stone consoles composed for serene everyday living.",
+    "beforeLabel": "Before · Raw Shell",
+    "afterLabel": "After · Completed Concept",
+    "beforeImage": "/media/transform/stage-01-1080.webp",
+    "afterImage": "/media/transform/stage-06-1080.webp",
+    "mediaOrigin": "ai_concept",
+    "isVerifiedProject": false
+  },
+  "categories": [
+    {
+      "id": "living-rooms",
+      "title": "Luxury Living Rooms",
+      "subtitle": "Warm architectural lounges",
+      "description": "Layered travertine, fluted walnut elevations, sculptural ivory seating, and warm 2700K cove illumination composed for serene everyday living and effortless hosting.",
+      "highlights": ["Bespoke TV & feature wall", "Layered cove lighting", "Custom drapery & stone tables"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/stage-06-900.webp",
+      "coverThumb": "/media/portfolio/stage-06-480.webp",
+      "tourRoomId": "living-room",
+      "whatsappMessage": "Hello, I am interested in luxury living room interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/stage-06-900.webp",
+          "thumb": "/media/portfolio/stage-06-480.webp",
+          "caption": "Completed twilight living room concept with fluted walnut panelling and cove lighting.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-living-02-900.webp",
+          "thumb": "/media/portfolio/extra-living-02-480.webp",
+          "caption": "Warm beige living lounge pairing textured upholstery, walnut coffee table, and brass arc lamp.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-living-01-900.webp",
+          "thumb": "/media/portfolio/extra-living-01-480.webp",
+          "caption": "Coffered architectural ceiling with veined marble focal wall and recessed dark wood display niches.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/stage-04-900.webp",
+          "thumb": "/media/portfolio/stage-04-480.webp",
+          "caption": "Daylight perspective highlighting sheer ivory drapery and travertine flooring.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "modular-kitchens",
+      "title": "Modular Kitchens",
+      "subtitle": "Obsidian, walnut & marble",
+      "description": "Ergonomic work triangles paired with matte obsidian base cabinetry, fluted walnut overhead storage, veined Calacatta surfaces, and concealed task lighting.",
+      "highlights": ["Soft-close modular hardware", "Waterfall stone island options", "Under-cabinet linear lighting"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-04-kitchen-900.webp",
+      "coverThumb": "/media/portfolio/tour-04-kitchen-480.webp",
+      "tourRoomId": "modular-kitchen",
+      "whatsappMessage": "Hello, I am interested in modular kitchen interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-04-kitchen-900.webp",
+          "thumb": "/media/portfolio/tour-04-kitchen-480.webp",
+          "caption": "Matte obsidian lower cabinets balanced with warm walnut uppers and gold-veined marble.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-kitchen-02-900.webp",
+          "thumb": "/media/portfolio/extra-kitchen-02-480.webp",
+          "caption": "Gloss bronze-charcoal modular cabinetry with warm under-cabinet LEDs and veined marble backsplash.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-complete-02-900.webp",
+          "thumb": "/media/portfolio/extra-complete-02-480.webp",
+          "caption": "Minimal open-plan kitchen island flowing cleanly into the main living space.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "master-bedrooms",
+      "title": "Master Bedrooms",
+      "subtitle": "Quiet evening sanctuaries",
+      "description": "Tailored upholstered headboards, vertical walnut slat walls, floating nightstands, dimmable bedside pendants, and soft acoustic layering for restorative comfort.",
+      "highlights": ["Custom upholstered headboard wall", "Floating walnut side units", "Warm dimmable reading sconces"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-05-master-bedroom-900.webp",
+      "coverThumb": "/media/portfolio/tour-05-master-bedroom-480.webp",
+      "tourRoomId": "master-bedroom",
+      "whatsappMessage": "Hello, I am interested in master bedroom interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-05-master-bedroom-900.webp",
+          "thumb": "/media/portfolio/tour-05-master-bedroom-480.webp",
+          "caption": "Warm ivory linen suite framed by fluted walnut walls and soft dusk coves.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-bedroom-01-900.webp",
+          "thumb": "/media/portfolio/extra-bedroom-01-480.webp",
+          "caption": "Matte charcoal accent wall paired with channel-tufted ivory upholstery and brass chandelier.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/tour-08-wardrobe-900.webp",
+          "thumb": "/media/portfolio/tour-08-wardrobe-480.webp",
+          "caption": "Adjoining walk-in dressing gallery in smoked glass and champagne bronze.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "childrens-bedrooms",
+      "title": "Children's Bedrooms",
+      "subtitle": "Playful yet timeless",
+      "description": "Calm natural oak joinery, integrated study zones, soft rounded edges, breathable linens, and adaptable storage crafted to grow gracefully with every stage.",
+      "highlights": ["Ergonomic built-in study desk", "Rounded child-safe carpentry", "Adaptable open & closed storage"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-06-kids-bedroom-900.webp",
+      "coverThumb": "/media/portfolio/tour-06-kids-bedroom-480.webp",
+      "tourRoomId": "childrens-bedroom",
+      "whatsappMessage": "Hello, I am interested in children's bedroom interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-06-kids-bedroom-900.webp",
+          "thumb": "/media/portfolio/tour-06-kids-bedroom-480.webp",
+          "caption": "Arched oak alcove bed paired with an integrated sunlit study corner.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "dining-areas",
+      "title": "Dining Areas",
+      "subtitle": "Sculptural gathering spaces",
+      "description": "Honed stone dining tables, upholstered bouclé seating, tall glass crockery vitrines, and linear alabaster chandeliers designed for memorable evenings.",
+      "highlights": ["Custom crockery & bar unit", "Linear sculptural chandelier", "Coordinated wall panelling"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-03-dining-900.webp",
+      "coverThumb": "/media/portfolio/tour-03-dining-480.webp",
+      "tourRoomId": "dining-area",
+      "whatsappMessage": "Hello, I am interested in dining area interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-03-dining-900.webp",
+          "thumb": "/media/portfolio/tour-03-dining-480.webp",
+          "caption": "Oval honed marble dining table below a champagne gold linear chandelier.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-dining-01-900.webp",
+          "thumb": "/media/portfolio/extra-dining-01-480.webp",
+          "caption": "High-rise dining room featuring sculpted taupe leather chairs, marble flooring, and gold pendant.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "false-ceiling-designs",
+      "title": "False Ceiling Designs",
+      "subtitle": "Sculpted light architecture",
+      "description": "Multi-tier gypsum ceilings, razor-thin curved LED coves, concealed curtain pelmets, and architectural linear magnetic tracks that shape spatial height and mood.",
+      "highlights": ["Seamless perimeter coves", "Magnetic track integration", "Acoustic & thermal layering"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/cat-false-ceiling-900.webp",
+      "coverThumb": "/media/portfolio/cat-false-ceiling-480.webp",
+      "tourRoomId": null,
+      "whatsappMessage": "Hello, I am interested in false ceiling and lighting designs. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/cat-false-ceiling-900.webp",
+          "thumb": "/media/portfolio/cat-false-ceiling-480.webp",
+          "caption": "Layered ivory gypsum ceiling with warm continuous cove strips and brass focal pendant.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-living-01-900.webp",
+          "thumb": "/media/portfolio/extra-living-01-480.webp",
+          "caption": "Classic coffered architectural ceiling grid with balanced recessed pin downlights.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/stage-02-900.webp",
+          "thumb": "/media/portfolio/stage-02-480.webp",
+          "caption": "Early envelope stage illustrating recessed gypsum trough geometry.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "wardrobes",
+      "title": "Wardrobes",
+      "subtitle": "Boutique dressing galleries",
+      "description": "Floor-to-ceiling tinted glass shutters with slim champagne bronze profiles, motion-sensor interior LEDs, custom accessory drawers, and integrated vanity mirrors.",
+      "highlights": ["Smoked glass & bronze frames", "Sensor-lit interior shelves", "Custom drawer organizers"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-08-wardrobe-900.webp",
+      "coverThumb": "/media/portfolio/tour-08-wardrobe-480.webp",
+      "tourRoomId": "wardrobe",
+      "whatsappMessage": "Hello, I am interested in custom wardrobes and dressing area interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-08-wardrobe-900.webp",
+          "thumb": "/media/portfolio/tour-08-wardrobe-480.webp",
+          "caption": "Walk-in dressing suite with warm vertical shelving light and marble island drawer.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "tv-units",
+      "title": "TV Units",
+      "subtitle": "Architectural focal walls",
+      "description": "Book-matched marble slabs framed in fluted walnut slats, concealed wire routing, floating low consoles, and soft perimeter backlighting for clutter-free cinema walls.",
+      "highlights": ["Hidden cable management", "Floating slatted consoles", "Backlit stone backdrops"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/cat-tv-unit-900.webp",
+      "coverThumb": "/media/portfolio/cat-tv-unit-480.webp",
+      "tourRoomId": "living-room",
+      "whatsappMessage": "Hello, I am interested in custom TV unit designs. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/cat-tv-unit-900.webp",
+          "thumb": "/media/portfolio/cat-tv-unit-480.webp",
+          "caption": "Book-matched marble backdrop with fluted walnut framing and halo LED glow.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-living-01-900.webp",
+          "thumb": "/media/portfolio/extra-living-01-480.webp",
+          "caption": "Recessed marble media wall framed by built-in dark timber display cabinetry.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/stage-03-900.webp",
+          "thumb": "/media/portfolio/stage-03-480.webp",
+          "caption": "Joinery build stage highlighting floating cabinet alignment.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "pooja-rooms",
+      "title": "Pooja Rooms",
+      "subtitle": "Serene spiritual sanctuaries",
+      "description": "Contemporary sacred corners crafted with backlit marble jaali carvings, natural teak or walnut altar drawers, antique brass bells, and calm golden illumination.",
+      "highlights": ["Backlit carved jaali panels", "Brass bell ceiling detailing", "Dedicated concealed diya storage"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-07-pooja-900.webp",
+      "coverThumb": "/media/portfolio/tour-07-pooja-480.webp",
+      "tourRoomId": "pooja-room",
+      "whatsappMessage": "Hello, I am interested in custom pooja room interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-07-pooja-900.webp",
+          "thumb": "/media/portfolio/tour-07-pooja-480.webp",
+          "caption": "Carved ivory marble backdrop with backlit lotus motif and natural wood altar.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "bathrooms",
+      "title": "Bathrooms",
+      "subtitle": "Private spa retreats",
+      "description": "Large-format travertine and bronze-veined marble, floating fluted vanities, backlit oval mirrors, frameless glass enclosures, and brushed champagne fixtures.",
+      "highlights": ["Moisture-resistant joinery", "Hotel-grade lighting niches", "Frameless glass partitions"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/tour-09-bathroom-900.webp",
+      "coverThumb": "/media/portfolio/tour-09-bathroom-480.webp",
+      "tourRoomId": "bathroom",
+      "whatsappMessage": "Hello, I am interested in luxury bathroom interiors. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/tour-09-bathroom-900.webp",
+          "thumb": "/media/portfolio/tour-09-bathroom-480.webp",
+          "caption": "Travertine spa bath with fluted walnut vanity and brushed gold rain shower.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-bath-01-900.webp",
+          "thumb": "/media/portfolio/extra-bath-01-480.webp",
+          "caption": "Architectural double vanity with fluted wood panelling, backlit dark marble, and amber glass bowls.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-bath-02-900.webp",
+          "thumb": "/media/portfolio/extra-bath-02-480.webp",
+          "caption": "Dramatic slate-veined marble suite featuring a freestanding soaking tub and gold floor filler.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "home-office",
+      "title": "Home Office Interiors",
+      "subtitle": "Focused executive studies",
+      "description": "Built-in walnut libraries, glare-free integrated task lighting, sculptural stone desks, and acoustic wall treatments tailored for serene concentration.",
+      "highlights": ["Floor-to-ceiling bookshelves", "Concealed power & wire trays", "Warm architectural task lighting"],
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/cat-home-office-900.webp",
+      "coverThumb": "/media/portfolio/cat-home-office-480.webp",
+      "tourRoomId": null,
+      "whatsappMessage": "Hello, I am interested in home office interior design. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/cat-home-office-900.webp",
+          "thumb": "/media/portfolio/cat-home-office-480.webp",
+          "caption": "Warm walnut library wall behind a monolithic travertine executive desk.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-office-03-900.webp",
+          "thumb": "/media/portfolio/extra-office-03-480.webp",
+          "caption": "Modern study pairing stone counter desk, copper-gold shelving, warm wall sconce, and garden view.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    },
+    {
+      "id": "complete-home",
+      "title": "Complete Home Interiors",
+      "subtitle": "Unified residence storytelling",
+      "description": "End-to-end architectural cohesion from foyer to balcony — matching wood veneers, stone palettes, ceiling datum lines, hardware finishes, and lighting color temperature throughout.",
+      "highlights": ["Room-by-room material continuity", "3D concept visualization", "Coordinated turnkey guidance"],
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "coverImage": "/media/portfolio/extra-complete-02-900.webp",
+      "coverThumb": "/media/portfolio/extra-complete-02-480.webp",
+      "tourRoomId": "entrance",
+      "whatsappMessage": "Hello, I am interested in complete home interior design. Please share your design options and estimated pricing.",
+      "gallery": [
+        {
+          "src": "/media/portfolio/extra-complete-02-900.webp",
+          "thumb": "/media/portfolio/extra-complete-02-480.webp",
+          "caption": "Open-plan residence uniting living lounge and minimalist oak-and-stone kitchen.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-living-03-900.webp",
+          "thumb": "/media/portfolio/extra-living-03-480.webp",
+          "caption": "Matte obsidian facade and warm vertical timber entrance lighting at dusk.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/extra-patio-01-900.webp",
+          "thumb": "/media/portfolio/extra-patio-01-480.webp",
+          "caption": "Twilight architectural terrace clad in natural timber slats and glass balustrades.",
+          "mediaOrigin": "reference_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/tour-01-entrance-900.webp",
+          "thumb": "/media/portfolio/tour-01-entrance-480.webp",
+          "caption": "Signature fluted walnut entrance foyer setting the residence's material language.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        },
+        {
+          "src": "/media/portfolio/tour-10-balcony-900.webp",
+          "thumb": "/media/portfolio/tour-10-balcony-480.webp",
+          "caption": "Twilight balcony lounge completing the indoor-outdoor rhythm.",
+          "mediaOrigin": "ai_concept",
+          "isVerifiedProject": false
+        }
+      ]
+    }
+  ],
+  "extendedConcepts": [
+    {
+      "id": "mood-bath-double",
+      "title": "Fluted Double Vanity",
+      "categoryId": "bathrooms",
+      "src": "/media/portfolio/extra-bath-01-900.webp",
+      "thumb": "/media/portfolio/extra-bath-01-480.webp",
+      "caption": "Backlit dark marble, fluted timber slats, and twin amber glass vessel basins.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the fluted double vanity bathroom concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-dining-skyline",
+      "title": "Skyline Dining Suite",
+      "categoryId": "dining-areas",
+      "src": "/media/portfolio/extra-dining-01-900.webp",
+      "thumb": "/media/portfolio/extra-dining-01-480.webp",
+      "caption": "Taupe leather seating, veined stone flooring, and sculptural gold chandelier overlooking the city.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the skyline dining suite concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-office-bronze",
+      "title": "Bronze & Stone Study",
+      "categoryId": "home-office",
+      "src": "/media/portfolio/extra-office-03-900.webp",
+      "thumb": "/media/portfolio/extra-office-03-480.webp",
+      "caption": "Minimalist stone desk paired with warm copper-gold shelving and courtyard greenery.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the bronze and stone home office concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-bedroom-charcoal",
+      "title": "Obsidian Master Suite",
+      "categoryId": "master-bedrooms",
+      "src": "/media/portfolio/extra-bedroom-01-900.webp",
+      "thumb": "/media/portfolio/extra-bedroom-01-480.webp",
+      "caption": "Matte charcoal wall contrasting with channel-tufted ivory upholstery and brass lighting.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the obsidian master suite concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-living-warm",
+      "title": "Warm Beige Lounge",
+      "categoryId": "living-rooms",
+      "src": "/media/portfolio/extra-living-02-900.webp",
+      "thumb": "/media/portfolio/extra-living-02-480.webp",
+      "caption": "Quiet neutral plaster, solid timber coffee table, saddle leather poufs, and brass arc lamp.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the warm beige lounge concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-kitchen-bronze",
+      "title": "Bronze & Marble Kitchen",
+      "categoryId": "modular-kitchens",
+      "src": "/media/portfolio/extra-kitchen-02-900.webp",
+      "thumb": "/media/portfolio/extra-kitchen-02-480.webp",
+      "caption": "Sleek bronze-charcoal cabinetry illuminated by warm linear under-cabinet LEDs.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the bronze and marble kitchen concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-media-coffered",
+      "title": "Coffered Marble Wall",
+      "categoryId": "tv-units",
+      "src": "/media/portfolio/extra-living-01-900.webp",
+      "thumb": "/media/portfolio/extra-living-01-480.webp",
+      "caption": "Architectural coffered ceiling over a book-matched marble media wall and wood niches.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the coffered marble TV wall concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-bath-onyx",
+      "title": "Slate Marble Sanctuary",
+      "categoryId": "bathrooms",
+      "src": "/media/portfolio/extra-bath-02-900.webp",
+      "thumb": "/media/portfolio/extra-bath-02-480.webp",
+      "caption": "Freestanding sculpted tub against dramatic grey-veined marble with brushed gold brassware.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the slate marble bathroom concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-home-open",
+      "title": "Open-Plan Residence",
+      "categoryId": "complete-home",
+      "src": "/media/portfolio/extra-complete-02-900.webp",
+      "thumb": "/media/portfolio/extra-complete-02-480.webp",
+      "caption": "Continuous light wood flooring bridging the lounge and minimalist stone kitchen island.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the open-plan residence concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-entry-obsidian",
+      "title": "Timber & Obsidian Entry",
+      "categoryId": "complete-home",
+      "src": "/media/portfolio/extra-living-03-900.webp",
+      "thumb": "/media/portfolio/extra-living-03-480.webp",
+      "caption": "Contemporary dark architectural facade warmed by vertical slatted wood entry glow.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the timber and obsidian entrance concept photo. Please share design options and pricing."
+    },
+    {
+      "id": "mood-terrace-dusk",
+      "title": "Twilight Timber Terrace",
+      "categoryId": "complete-home",
+      "src": "/media/portfolio/extra-patio-01-900.webp",
+      "thumb": "/media/portfolio/extra-patio-01-480.webp",
+      "caption": "Warm vertical timber cladding and frameless glass balustrade illuminated at dusk.",
+      "mediaOrigin": "reference_concept",
+      "isVerifiedProject": false,
+      "whatsappMessage": "Hello, I liked the twilight timber terrace concept photo. Please share design options and pricing."
+    }
+  ]
+}

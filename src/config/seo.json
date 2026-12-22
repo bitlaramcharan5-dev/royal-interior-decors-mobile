@@ -1,0 +1,25 @@
+{
+  "defaultTitle": "Royal Interior Decors | Luxury Interior Design Studio",
+  "pages": {
+    "home": {
+      "path": "/",
+      "title": "Royal Interior Decors | Cinematic Luxury Interior Design",
+      "description": "Experience a scroll-controlled luxury living room transformation, curated residential interiors, and direct WhatsApp consultation with Royal Interior Decors (+91 97048 99390)."
+    },
+    "portfolio": {
+      "path": "/portfolio/",
+      "title": "Interior Portfolio & Concept Lookbook | Royal Interior Decors",
+      "description": "Explore living rooms, modular kitchens, master bedrooms, pooja rooms, wardrobes, a 10-room portrait concept photo lookbook, and an interactive before-and-after transformation slider."
+    },
+    "services": {
+      "path": "/services/",
+      "title": "Interior Design Services | Royal Interior Decors",
+      "description": "Explore full-home interior design, modular kitchens, custom wardrobes, false ceiling & lighting, 3D visualization, and turnkey execution enquiries via WhatsApp."
+    },
+    "about": {
+      "path": "/about/",
+      "title": "About & Contact | Royal Interior Decors",
+      "description": "Connect directly with Royal Interior Decors on +91 97048 99390, WhatsApp, or the official Google Business Profile for consultations and directions."
+    }
+  }
+}

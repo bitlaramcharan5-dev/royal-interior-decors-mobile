@@ -1,0 +1,77 @@
+{
+  "mode": "staged-crossfade",
+  "externalSequence": {
+    "enabled": false,
+    "frameCount": 120,
+    "pathPattern": "/media/transform/frames/frame_{index}.webp",
+    "padLength": 4
+  },
+  "heroHeadline": "Every space begins with a vision.",
+  "heroSubheadline": "Architectural Interior Design · Concept Showcase",
+  "scrollHint": "Scroll to transform the space",
+  "finalCtaLabel": "Get Your Dream Interiors",
+  "finalCtaWhatsappMessage": "Hello, I explored your interior transformation showcase and would like to get my dream interiors designed. Could we arrange a consultation?",
+  "disclaimer": "Transformation visuals are AI-generated conceptual renders illustrating our design direction.",
+  "stages": [
+    {
+      "id": 1,
+      "step": "01",
+      "label": "Raw Shell",
+      "title": "The Empty Canvas",
+      "detail": "Bare plastered walls, raw concrete slab, and natural daylight reveal the room's true proportions.",
+      "overlayText": "Every space begins with a vision.",
+      "image720": "/media/transform/stage-01-720.webp",
+      "image1080": "/media/transform/stage-01-1080.webp"
+    },
+    {
+      "id": 2,
+      "step": "02",
+      "label": "Envelope",
+      "title": "Finishes & Ceiling",
+      "detail": "Warm ivory limewash walls, large-format travertine flooring, and sculpted recessed gypsum ceiling planes take shape.",
+      "overlayText": null,
+      "image720": "/media/transform/stage-02-720.webp",
+      "image1080": "/media/transform/stage-02-1080.webp"
+    },
+    {
+      "id": 3,
+      "step": "03",
+      "label": "Joinery",
+      "title": "Walnut & Cabinetry",
+      "detail": "Vertical fluted walnut wall panelling, bespoke TV console, and precision-fitted cabinetry anchor the architecture.",
+      "overlayText": "Designed around your lifestyle.",
+      "image720": "/media/transform/stage-03-720.webp",
+      "image1080": "/media/transform/stage-03-1080.webp"
+    },
+    {
+      "id": 4,
+      "step": "04",
+      "label": "Styling",
+      "title": "Drapery & Accents",
+      "detail": "Floor-to-ceiling sheer ivory linen drapery, corner fluted walnut trims with brass inlay, ceramic vessels, and tactile details soften every line.",
+      "overlayText": "Crafted with attention to detail.",
+      "image720": "/media/transform/stage-04-720.webp",
+      "image1080": "/media/transform/stage-04-1080.webp"
+    },
+    {
+      "id": 5,
+      "step": "05",
+      "label": "Lighting",
+      "title": "Warm Illumination",
+      "detail": "2700K architectural cove lighting, vertical grazing LEDs, and warm floating under-panel glows awaken the room at dusk.",
+      "overlayText": null,
+      "image720": "/media/transform/stage-05-720.webp",
+      "image1080": "/media/transform/stage-05-1080.webp"
+    },
+    {
+      "id": 6,
+      "step": "06",
+      "label": "Reveal",
+      "title": "The Living Sanctuary",
+      "detail": "The completed residence — balanced, tranquil, and unmistakably tailored for timeless living.",
+      "overlayText": "Transforming spaces into extraordinary experiences.",
+      "image720": "/media/transform/stage-06-720.webp",
+      "image1080": "/media/transform/stage-06-1080.webp"
+    }
+  ]
+}

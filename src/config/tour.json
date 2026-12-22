@@ -1,0 +1,117 @@
+{
+  "title": "10-Room Concept Photo Lookbook",
+  "subtitle": "Explore a unified 9:16 portrait residence concept — room by room, in crisp architectural photography.",
+  "disclaimer": "All visuals are AI-generated conceptual interior photographs illustrating design direction. Replace images in /public/media/portfolio/ anytime with real project photos.",
+  "rooms": [
+    {
+      "id": "entrance",
+      "order": 1,
+      "title": "Entrance",
+      "subtitle": "Grand fluted walnut foyer",
+      "photoSrc": "/media/portfolio/tour-01-entrance-900.webp",
+      "thumbSrc": "/media/portfolio/tour-01-entrance-480.webp",
+      "description": "Fluted walnut main door, book-matched travertine wall, backlit arched mirror, and floating stone console.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "living-room",
+      "order": 2,
+      "title": "Living Room",
+      "subtitle": "Architectural evening lounge",
+      "photoSrc": "/media/portfolio/stage-06-900.webp",
+      "thumbSrc": "/media/portfolio/stage-06-480.webp",
+      "description": "Warm fluted walnut elevations, book-matched marble TV wall, sculpted cove ceiling, sheer linen drapery, and soft dusk illumination.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "dining-area",
+      "order": 3,
+      "title": "Dining Area",
+      "subtitle": "Marble & champagne light",
+      "photoSrc": "/media/portfolio/tour-03-dining-900.webp",
+      "thumbSrc": "/media/portfolio/tour-03-dining-480.webp",
+      "description": "Oval honed marble dining table anchored by a smoked-glass crockery cabinet and sculptural alabaster chandelier.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "modular-kitchen",
+      "order": 4,
+      "title": "Modular Kitchen",
+      "subtitle": "Matte obsidian & walnut",
+      "photoSrc": "/media/portfolio/tour-04-kitchen-900.webp",
+      "thumbSrc": "/media/portfolio/tour-04-kitchen-480.webp",
+      "description": "Waterfall Calacatta Gold marble island paired with matte obsidian base units and warm LED-lit walnut uppers.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "master-bedroom",
+      "order": 5,
+      "title": "Master Bedroom",
+      "subtitle": "Warm linen sanctuary",
+      "photoSrc": "/media/portfolio/tour-05-master-bedroom-900.webp",
+      "thumbSrc": "/media/portfolio/tour-05-master-bedroom-480.webp",
+      "description": "Upholstered ivory headboard flanked by vertical walnut slats, floating nightstands, and golden globe pendants.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "childrens-bedroom",
+      "order": 6,
+      "title": "Children's Bedroom",
+      "subtitle": "Calm oak alcove & study",
+      "photoSrc": "/media/portfolio/tour-06-kids-bedroom-900.webp",
+      "thumbSrc": "/media/portfolio/tour-06-kids-bedroom-480.webp",
+      "description": "Timeless arched oak alcove bed with an integrated sunlit study desk and warm tactile wool textures.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "pooja-room",
+      "order": 7,
+      "title": "Pooja Room",
+      "subtitle": "Backlit lotus marble sanctuary",
+      "photoSrc": "/media/portfolio/tour-07-pooja-900.webp",
+      "thumbSrc": "/media/portfolio/tour-07-pooja-480.webp",
+      "description": "Carved ivory marble backdrop illuminated by a soft golden jaali halo, natural wood altar, and antique brass bells.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "wardrobe",
+      "order": 8,
+      "title": "Wardrobe & Dressing",
+      "subtitle": "Smoked glass & bronze trim",
+      "photoSrc": "/media/portfolio/tour-08-wardrobe-900.webp",
+      "thumbSrc": "/media/portfolio/tour-08-wardrobe-480.webp",
+      "description": "Floor-to-ceiling tinted glass wardrobes, concealed shelf strips, marble accessory island, and arched vanity mirror.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "bathroom",
+      "order": 9,
+      "title": "Bathroom",
+      "subtitle": "Travertine private spa",
+      "photoSrc": "/media/portfolio/tour-09-bathroom-900.webp",
+      "thumbSrc": "/media/portfolio/tour-09-bathroom-480.webp",
+      "description": "Large-format travertine slabs, fluted walnut floating vanity, backlit oval mirror, and brushed champagne fixtures.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    },
+    {
+      "id": "balcony",
+      "order": 10,
+      "title": "Balcony",
+      "subtitle": "Twilight outdoor lounge",
+      "photoSrc": "/media/portfolio/tour-10-balcony-900.webp",
+      "thumbSrc": "/media/portfolio/tour-10-balcony-480.webp",
+      "description": "Natural timber slat privacy wall, sculpted teak seating, potted olive greenery, and recessed warm deck lighting.",
+      "mediaOrigin": "ai_concept",
+      "isVerifiedProject": false
+    }
+  ]
+}
